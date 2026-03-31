@@ -122,11 +122,15 @@ h1 em, h2 em, h3 em {
     radial-gradient(ellipse 70% 70% at var(--p2x) var(--p2y), #c9a84c, transparent),
     radial-gradient(ellipse 90% 90% at var(--p3x) var(--p3y), #dfc070, transparent),
     radial-gradient(ellipse 100% 100% at var(--p4x) var(--p4y), #f0d898, transparent);
+  background-size: 105% 130%;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
   animation: move-color-points 6s linear infinite;
-  display: inline;
+  display: inline-block;
+  padding-right: 0.5em;
+  padding-bottom: 0.2em;
+  line-height: 1.3;
 }
 
 .eyebrow {
